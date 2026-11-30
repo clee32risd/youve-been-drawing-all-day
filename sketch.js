@@ -843,7 +843,7 @@ function injectCSS() {
     .chips { margin:20px 0; } .chip { display:inline-block; font-size:16px; font-weight:500; padding:6px 16px; border-radius:999px; background:#FFB4A2; color:#0E1015; }
     .grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:20px; }
     .food { position:relative; display:flex; flex-direction:column; gap:6px; text-align:left; padding:14px 14px 16px; border-radius:18px; border:1px solid #2A2F3A; background:#171A21; }
-    .food i { height:96px; border-radius:12px; } .food b { font-size:20px; font-weight:600; margin-top:4px; } .food span { font-size:15px; color:#8B92A0; }
+    .food i { display:block; width:100%; height:96px; border-radius:12px; } .food b { font-size:20px; font-weight:600; margin-top:4px; } .food span { font-size:15px; color:#8B92A0; }
     .food .check { display:none; position:absolute; right:8px; top:8px; width:30px; height:30px; border-radius:50%; background:#7C9CFF; color:#fff; font-style:normal; font-size:16px; align-items:center; justify-content:center; }
     .food.sel { border:3px solid #7C9CFF; padding:12px 12px 14px; } .food.sel .check { display:flex; }
     .order { width:380px; box-sizing:border-box; padding:28px; background:#1D2129; border-left:1px solid #2A2F3A; display:flex; flex-direction:column; gap:14px; }
